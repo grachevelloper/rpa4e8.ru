@@ -19,6 +19,9 @@
   position: absolute;
   bottom: 14px;
   left: 14px;
+}
+
+.office figcaption a {
   min-height: 40px;
   width: 190px;
   display: flex;
@@ -40,6 +43,9 @@
   .office figcaption {
     left: 30px;
     bottom: 30px;
+  }
+
+  .office figcaption a {
     min-height: 42px;
     width: 210px;
   }

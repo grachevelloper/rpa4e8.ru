@@ -1,6 +1,7 @@
 import office720 from '../../assets/images/office-720.webp';
 import office1200 from '../../assets/images/office-1200.webp';
 import office1448 from '../../assets/images/office-1448.webp';
+import AddressLink from '../../shared/ui/AddressLink/AddressLink';
 
 import { officeContent } from './office.data';
 
@@ -21,7 +22,9 @@ export default function Office() {
           alt={officeContent.imageAlt}
         />
 
-        <figcaption>{officeContent.caption}</figcaption>
+        <figcaption>
+          <AddressLink label={officeContent.caption} />
+        </figcaption>
       </figure>
     </div>
   );

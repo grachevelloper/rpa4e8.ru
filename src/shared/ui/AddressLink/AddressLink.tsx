@@ -5,7 +5,7 @@ import { addressLinkContent } from './addressLink.data';
 
 import styles from './AddressLink.module.css';
 
-export default function AddressLink() {
+export default function AddressLink({ label = contacts.address }: { label?: string }) {
   const tooltipId = useId();
   const [dismissed, setDismissed] = useState(false);
 
@@ -15,7 +15,7 @@ export default function AddressLink() {
       href={contacts.maps}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={contacts.address}
+      aria-label={label}
       aria-describedby={tooltipId}
       data-tooltip-dismissed={dismissed}
       onKeyDown={(event) => {
@@ -24,7 +24,7 @@ export default function AddressLink() {
       onBlur={() => setDismissed(false)}
       onPointerLeave={() => setDismissed(false)}
     >
-      <span>{contacts.address}</span>
+      <span>{label}</span>
 
       <svg
         className={styles.icon}
